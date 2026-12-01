@@ -392,7 +392,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
         <a class="btn btn-primary" href="#pricing" data-buy="premium">Get Premium</a>
       </div>
     </div>
-    <p class="note">No monthly fees, ever. Already have Basic? Contact us to upgrade to Premium for ₦15,000.</p>
+    <p class="note">No monthly fees, ever. Already have Basic? <a href="mailto:pandastudio@beliyona.com">Contact us</a> to upgrade to Premium for ₦15,000.</p>
   </div>
 </section>
 
@@ -424,7 +424,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <footer>
   <div class="wrap">
     <span>© 2026 <span data-cfg="business">[Your business name]</span>. All rights reserved.</span>
-    <span>Questions? <a data-cfg="email" href="#">[your support email]</a><span data-cfg="socialwrap"> · <a data-cfg="social" href="#">[your social handle]</a></span></span>
+    <span>Questions? <a href="mailto:pandastudio@beliyona.com">pandastudio@beliyona.com</a></span>
   </div>
 </footer>
 
@@ -437,9 +437,6 @@ const SHOP = {
   basic:   "https://paystack.shop/pay/yv8octqa81",
   premium: "https://paystack.shop/pay/ytzs8dbi5m",
   business: "Panda Studio",
-  email:    "",
-  social:   "",           /* e.g. "@pandastudio" */
-  socialUrl:"",           /* e.g. "https://instagram.com/pandastudio" */
   /* LAUNCH WEEK 50% OFF: set on: true on launch day, false when the week ends */
   launch: { on: false, basic: "₦10,000", premium: "₦17,500",
             banner: "Launch week: 50% off Basic and Premium" }
@@ -451,10 +448,6 @@ const SHOP = {
   });
   const set=(k,fn)=>document.querySelectorAll('[data-cfg="'+k+'"]').forEach(fn);
   if (SHOP.business) set('business', el=>el.textContent = SHOP.business);
-  if (SHOP.email) set('email', el=>{el.textContent = SHOP.email; el.href = 'mailto:'+SHOP.email;});
-  else set('email', el=>el.replaceWith(document.createTextNode('message us')));
-  if (SHOP.social) set('social', el=>{el.textContent = SHOP.social; if (SHOP.socialUrl){el.href = SHOP.socialUrl; el.target='_blank'; el.rel='noopener';} else el.removeAttribute('href');});
-  else set('socialwrap', el=>el.remove());
   const L = SHOP.launch;
   if (L && L.on){
     const b = document.getElementById('launch'); b.textContent = L.banner; b.hidden = false;
