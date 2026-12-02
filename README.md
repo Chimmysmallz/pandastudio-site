@@ -1,5 +1,5 @@
-# Panda Studio website
+# Beliyona Studio website
 
-Landing page for Panda Studio, served at https://pandastudio.beliyona.com via GitHub Pages.
+Landing page for Beliyona Studio, served at https://studio.beliyona.com (Cloudflare Pages, deployed from this repo).
 
-Shop settings (buy links, contact details, launch discount) are in the `SHOP` block at the bottom of `index.html`.
+Shop settings (buy links, launch discount) are in the `SHOP` block at the bottom of `index.html`.
