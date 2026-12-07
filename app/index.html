@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Beliyona Studio – make animated videos on your phone</title>
+<meta name="description" content="Make animated videos with a talking presenter, music and captions in two minutes, right on your phone. Reels, TikTok, Status, Instagram and YouTube sizes.">
+<meta name="theme-color" content="#120f22">
+<meta property="og:title" content="Beliyona Studio – animated videos on your phone">
+<meta property="og:description" content="Pick a template, type your words, download. Reels, TikTok, Status and YouTube sizes.">
+<meta property="og:image" content="https://studio.beliyona.com/app/icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<header class="top">
+  <button id="backBtn" class="btn sm" hidden aria-label="Back to home">‹</button>
+  <div class="brand"><span class="logo">🐼</span><span class="word">Beliyona</span> <b>Studio</b></div>
+  <span class="sp"></span>
+  <button id="planChip" class="chip free">Free preview</button>
+  <button id="acctBtn" class="btn sm">Sign in</button>
+</header>
+<main>
+  <section id="home" class="screen on">
+    <div class="hero">
+      <h1>Make a scroll-stopping video in <em>2 minutes</em></h1>
+      <p>Pick a template, change the words, record your voice if you like, and download. No editing skills needed.</p>
+    </div>
+    <h2 class="sec">Start with a template</h2>
+    <div id="tplGrid" class="tgrid"></div>
+    <button id="newBlank" class="btn block" style="margin-top:12px">＋ Start from scratch</button>
+    <h2 class="sec">Your videos</h2>
+    <div id="drafts" class="drafts"></div>
+    <p class="legal">Free to try. Download in HD from ₦2,000 a month. <a href="../">About Beliyona Studio</a> · <a href="../terms.html#privacy">Privacy</a> · <a href="../terms.html#plans">Terms</a></p>
+  </section>
+  <section id="editor" class="screen">
+    <div class="stagewrap" id="stagewrap">
+      <div class="stage" id="stage"><canvas id="cv"></canvas><button id="bigPlay" class="bigplay" aria-label="Play">▶</button><span class="taphint" id="tapHint">Tap anything to edit · swipe for next scene</span></div>
+    </div>
+    <div class="transport"><button id="playBtn" class="btn sm">▶ Play all</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Video position"><span class="tc" id="tc">0.0s</span></div>
+    <div id="strip" class="strip"></div>
+    <nav class="tabs">
+      <button class="tab on" data-tab="edit">✏️ Edit</button>
+      <button class="tab" data-tab="style">🎨 Style</button>
+      <button class="tab" data-tab="char">🧑 Character</button>
+      <button class="tab" data-tab="sound">🎵 Sound</button>
+      <button class="tab" data-tab="size">📐 Size</button>
+    </nav>
+    <div id="panel" class="panel"></div>
+  </section>
+</main>
+<div class="dlbar" id="dlbar"><button class="btn primary" id="dlBtn">⬇ Download video</button></div>
+<div id="sheet" class="sheet"><div class="sheet-card"><button class="sheet-x" aria-label="Close">×</button><div id="sheetBody"></div></div></div>
+<div id="toast" role="status"></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://js.paystack.co/v1/inline.js" async></script>
+<script src="chars.js?v=1"></script>
+<script src="engine.js?v=1"></script>
+<script src="templates.js?v=1"></script>
+<script src="audio.js?v=1"></script>
+<script src="account.js?v=1"></script>
+<script src="app.js?v=1"></script>
+<script>setTimeout(function(){var h=document.getElementById('tapHint');if(h)h.style.opacity=0;},6000);</script>
+</body>
+</html>
