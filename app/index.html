@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://js.paystack.co https://*.paystack.co https://*.paystack.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' data: blob: https://hype-pay.chidexnwabulue.workers.dev https://*.googleapis.com https://*.paystack.co https://*.paystack.com; frame-src https://*.paystack.co https://*.paystack.com https://hypeactive-ba75d.firebaseapp.com https://accounts.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://*.paystack.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="stylesheet" href="studio.css?v=202612071013">
+<link rel="stylesheet" href="studio.css?v=202612071033">
 </head>
 <body>
 <header class="top">
@@ -29,10 +29,11 @@
   <section id="home" class="screen on">
     <div class="hero">
       <h1>Make a scroll-stopping video in <em>2 minutes</em></h1>
-      <p>Pick a template, change the words, record your voice if you like, and download. No editing skills needed.</p>
+      <p>Lessons, stories, quizzes, infographics and adverts. Pick a template or describe it, change the words, add an AI voice, and download.</p>
       <button id="magicBtn" class="btn primary block" style="margin-top:14px;font-size:17px;padding:15px">✨ Magic create: describe your video</button>
     </div>
     <h2 class="sec">Start with a template</h2>
+    <div class="pills" id="tplCats" style="margin-bottom:12px"></div>
     <div id="tplGrid" class="tgrid"></div>
     <button id="newBlank" class="btn block" style="margin-top:12px">＋ Start from scratch</button>
     <h2 class="sec">Your videos</h2>
@@ -62,6 +63,6 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://js.paystack.co/v1/inline.js" async></script>
-<script src="studio.js?v=202612071013"></script>
+<script src="studio.js?v=202612071033"></script>
 </body>
 </html>
