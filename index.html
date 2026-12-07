@@ -5,14 +5,14 @@
 <script>if(location.hostname==="pandastudio.beliyona.com"){location.replace("https://studio.beliyona.com"+location.pathname+location.search+location.hash);}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Beliyona Studio™ – Make animated reels, stories, quizzes &amp; infographics on your computer</title>
-<meta name="description" content="Create animated reels with a talking cartoon presenter. Stories, kids' videos, quizzes and infographics. No subscription. Pay once, use forever.">
+<title>Beliyona Studio™ – Make animated reels, stories, quizzes &amp; infographics on your phone</title>
+<meta name="description" content="Make animated videos and infographics on your phone: a talking cartoon presenter, charts, stories, quizzes and lessons. Free to try; plans from ₦2,000 a month.">
 <link rel="canonical" href="https://studio.beliyona.com/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://studio.beliyona.com/">
 <meta property="og:title" content="Beliyona Studio: make animated reels on your computer">
-<meta property="og:description" content="A talking cartoon presenter, stories, kids' videos, quizzes and infographics. Pay once, use forever.">
+<meta property="og:description" content="A talking cartoon presenter, stories, kids' videos, quizzes and infographics, made on your phone. Free to try.">
 <meta property="og:image" content="https://studio.beliyona.com/assets/02-8d2ab65b.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -182,9 +182,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   .phones{height:420px}
   .phone{width:180px}.phone.p2{width:200px}
   .band{padding:26px}
-  nav .btn{display:none}
+  nav .btn{padding:8px 12px;font-size:13px;white-space:nowrap}
+  nav .logo{font-size:16px;white-space:nowrap}
 }
 @media print{nav{position:static}.phone{animation:none}.hero::before,.hero::after{display:none}section{padding-block:28px;break-inside:avoid}}
+html,body{overflow-x:clip}.hero{overflow:hidden}
+.pgroup{font-size:20px;margin:34px 0 14px;text-align:center}.pgroup small{display:block;font-size:14px;font-weight:500;color:var(--muted,#6b6585);margin-top:4px}.per{font-size:15px;opacity:.7}
 </style>
 </head>
 <body>
@@ -194,30 +197,27 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   <div class="wrap">
     <a class="logo" href="#top"><span class="logo-mark"><svg class="panda" width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.2" cy="5.6" r="3.3" fill="#ff4f9a"/><circle cx="18.8" cy="5.6" r="3.3" fill="#ff4f9a"/><circle cx="5.2" cy="5.6" r="1.6" fill="#c2185b"/><circle cx="18.8" cy="5.6" r="1.6" fill="#c2185b"/><circle cx="12" cy="13" r="8.6" fill="#fff" stroke="#1d1b2a" stroke-width=".7"/><ellipse cx="8.4" cy="12.4" rx="2.6" ry="3" transform="rotate(-25 8.4 12.4)" fill="#ff4f9a"/><ellipse cx="15.6" cy="12.4" rx="2.6" ry="3" transform="rotate(25 15.6 12.4)" fill="#ff4f9a"/><path d="M5.6 11.2h5.4l-.5 2.4a1.9 1.9 0 0 1-1.9 1.5H7.4a1.9 1.9 0 0 1-1.9-1.6z" fill="#1d1b2a"/><path d="M13 11.2h5.4l-.1 2.3a1.9 1.9 0 0 1-1.9 1.6h-1.2a1.9 1.9 0 0 1-1.9-1.5z" fill="#1d1b2a"/><path d="M11 11.6h2" stroke="#1d1b2a" stroke-width=".9"/><path d="M6.6 12.1l1.4 0M14 12.1l1.4 0" stroke="#fff" stroke-width=".6" stroke-linecap="round" opacity=".8"/><ellipse cx="12" cy="16.4" rx="1.3" ry=".9" fill="#1d1b2a"/><path d="M10.6 18.2q1.4 1 2.8 0" stroke="#1d1b2a" stroke-width=".7" fill="none" stroke-linecap="round"/></svg></span> Beliyona Studio&trade;</a>
     <div class="links">
-      <a href="#demo">Demo</a>
       <a href="#make">What you can make</a>
+      <a href="#teachers">Teachers</a>
       <a href="#how">How it works</a>
-      <a href="#characters">Characters</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a class="btn btn-primary btn-sm" href="#pricing">Get Beliyona Studio</a>
+    <a class="btn btn-primary btn-sm" href="app/">Open the app</a>
   </div>
 </nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="pill"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4"/></svg>PAY ONCE · USE FOREVER</span>
-      <h1>Make scroll-stopping <em>animated reels</em> in minutes</h1>
-      <p class="lead">A cartoon presenter that talks in your voice, numbers that count up, stories, kids' videos, quizzes and infographics. Made on your own computer, with no subscription and no editing skills.</p>
+      <span class="pill"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4"/></svg>Works on any phone</span>
+      <h1>Animated videos and infographics, <em>made on your phone</em></h1>
+      <p class="lead">Pick a template or just describe your video. A cartoon presenter, charts that grow, stories, quizzes and lessons, ready for Reels, TikTok, WhatsApp Status and YouTube. No editing skills needed.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#pricing">Get it now – from <span data-price="from">₦20,000</span></a>
-        <a class="btn btn-ghost" href="app/">📱 Make videos on your phone</a>
-        <a class="btn btn-ghost" href="#free">Try it free</a>
-        <a class="btn btn-ghost" href="#demo"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>Watch the demo</a>
+        <a class="btn btn-primary" href="app/">Open the app, free to try</a>
+        <a class="btn btn-ghost" href="#pricing">See pricing</a>
       </div>
-      <div class="trust"><span>Pay once, use forever</span><span>Works offline</span><span>Windows &amp; Mac</span><span>MP4 for Reels, TikTok &amp; Status</span></div>
+      <div class="trust"><span>Works in your phone's browser</span><span>Every size: 9:16, 4:5, 1:1, 16:9</span><span>Your logo on every video</span><span>Plans from ₦2,000 a month</span></div>
     </div>
     <div class="phones" aria-hidden="true">
       <div class="phone p1"><img src="assets/01-f9225bdf.jpg" alt=""></div>
@@ -241,7 +241,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
         <li>10 animated settings: market, office, classroom, outer space and more</li>
         <li>Exports a ready-to-post 1080 × 1920 MP4</li>
       </ul>
-      <div class="cta-row" style="margin-block-start:22px"><a class="btn btn-primary" href="#pricing">Get Beliyona Studio</a></div>
+      <div class="cta-row" style="margin-block-start:22px"><a class="btn btn-primary" href="app/">Try it in the app</a></div>
     </div>
   </div>
 </section>
@@ -294,7 +294,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
     <div class="center">
       <div class="eyebrow">For teachers, schools and parents</div>
       <h2>Lessons and stories children actually watch</h2>
-      <p class="sub">Make a talking-character story, a phonics video or a quiz on your phone in minutes, then print the matching worksheet with an answer key. Translate it into Yoruba, Igbo or Hausa with one tap.</p>
+      <p class="sub">Make a talking-character story, a phonics video or a quiz on your phone in minutes, then print the matching worksheet with an answer key. Add an AI voice, then share or print.</p>
     </div>
     <div class="show">
       <figure><img src="assets/edu-story.jpg" alt="Two cartoon animals talking in a forest with a speech bubble" loading="lazy"><figcaption>Stories with two characters<small>Speech bubbles, 7 settings and an AI voice.</small></figcaption></figure>
@@ -318,7 +318,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <div class="step"><h3>Pick a template</h3><p>Start from a ready-made design, or type a topic and get script ideas instantly.</p></div>
       <div class="step"><h3>Change the words</h3><p>Edit the headline and what the character says. Highlight any word with one tap.</p></div>
       <div class="step"><h3>Add your voice</h3><p>Record straight into the app. The character's mouth moves with your voice.</p></div>
-      <div class="step"><h3>Export &amp; post</h3><p>Download an MP4 in 1080 × 1920, the perfect size for every vertical platform.</p></div>
+      <div class="step"><h3>Export &amp; post</h3><p>Pick a size (9:16, 4:5, 1:1 or 16:9) and download a full-HD video or images on a plan.</p></div>
     </div>
   </div>
 </section>
@@ -348,76 +348,66 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
       <h2>Small tool. Big results.</h2>
     </div>
     <div class="feat">
-      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4"/></svg></span><h3>Your voice, lip-synced</h3><p>Record, upload audio, or use free offline computer voices.</p></div>
-      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4"/></svg></span><h3>Content ideas on tap</h3><p>Type a topic and get ready-made scripts for tips, stories, quizzes and more.</p></div>
-      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1.2"/><circle cx="17.5" cy="10.5" r="1.2"/><circle cx="8.5" cy="7.5" r="1.2"/><circle cx="6.5" cy="12.5" r="1.2"/><path d="M12 2a10 10 0 1 0 0 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7H17a5 5 0 0 0 5-5C22 6 17.5 2 12 2z"/></svg></span><h3>10+ one-click themes</h3><p>Corkboard, chalkboard, poster, sunset, kids playground, storybook and more.</p></div>
-      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></span><h3>Your fonts &amp; colours</h3><p>Pick fonts, colours and backgrounds, or upload your own font and image.</p></div>
+      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4"/></svg></span><h3>Your voice, lip-synced</h3><p>Record your own voice, or tap AI voice to have the presenter read your words.</p></div>
+      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4"/></svg></span><h3>Magic create</h3><p>Describe your video in a sentence and get a ready-made draft to tweak.</p></div>
+      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1.2"/><circle cx="17.5" cy="10.5" r="1.2"/><circle cx="8.5" cy="7.5" r="1.2"/><circle cx="6.5" cy="12.5" r="1.2"/><path d="M12 2a10 10 0 1 0 0 20c1 0 1.7-.8 1.7-1.7 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.8-1.7 1.7-1.7H17a5 5 0 0 0 5-5C22 6 17.5 2 12 2z"/></svg></span><h3>27 templates, 4 character styles</h3><p>Business, lessons, health, finance and infographics, with clay, doodle, comic or mascot presenters.</p></div>
+      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></span><h3>Your fonts &amp; colours</h3><p>Pick fonts, colours and backgrounds, or use your own photo, logo and link.</p></div>
       <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="20" x2="20" y2="20"/><rect x="6" y="11" width="3" height="7"/><rect x="11" y="6" width="3" height="12"/><rect x="16" y="14" width="3" height="4"/></svg></span><h3>Animated numbers</h3><p>Stat cards count up, bar charts grow and rings fill on their own.</p></div>
-      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Private &amp; offline</h3><p>Everything runs on your computer. Nothing is uploaded anywhere.</p></div>
+      <div><span class="ic"><svg class="ico" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span><h3>Private by design</h3><p>Your photos and logo stay on your phone. Nothing you add is uploaded.</p></div>
     </div>
   </div>
 </section>
 
-<section id="packs">
-  <div class="wrap">
-    <div class="band">
-      <div class="eyebrow" style="color:#fff">Premium template packs</div>
-      <h2>37 ready-made videos. Just change the words.</h2>
-      <p class="sub">Every Premium template is fully designed, with scenes, characters, settings and timing done for you.</p>
-      <div class="packs">
-        <div class="pack"><strong><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>Starter Pack</strong><span>6 templates · one of every kind</span></div>
-        <div class="pack"><strong><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Business &amp; Money</strong><span>7 templates · tips, pricing, customer stories</span></div>
-        <div class="pack"><strong><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Kids &amp; Learning</strong><span>6 templates · science, habits, values</span></div>
-        <div class="pack"><strong><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12" y2="17"/></svg>Quiz &amp; Games</strong><span>6 templates · general knowledge, Nigeria, emoji</span></div>
-        <div class="pack"><strong><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="20" x2="20" y2="20"/><rect x="6" y="11" width="3" height="7"/><rect x="11" y="6" width="3" height="12"/><rect x="16" y="14" width="3" height="4"/></svg>Infographics</strong><span>6 templates · stats, steps, events</span></div>
-        <div class="pack"><strong><svg class="ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Stories &amp; Motivation</strong><span>6 templates · stories, quotes, testimonials</span></div>
-      </div>
-      <p style="margin:18px 0 0;font-weight:700">+ 10 bonus ready-made characters</p>
-    </div>
-  </div>
-</section>
+
 
 <section id="pricing">
   <div class="wrap">
     <div class="center">
       <div class="eyebrow">Simple pricing</div>
-      <h2>Pay once. Create forever.</h2>
-      <p class="sub">No monthly fees. Instant download after payment.</p>
+      <h2>Start free. Pay when you're ready to download.</h2>
+      <p class="sub">Make and preview as many videos as you like for free. Choose a plan to download them in full HD with no watermark.</p>
     </div>
+    <h3 class="pgroup">📱 Phone app <small>monthly, on any phone or computer browser</small></h3>
+    <div class="prices">
+      <div class="price">
+        <h3>Lite</h3>
+        <p class="who">For trying it out and small pages</p>
+        <div><span class="amount">₦2,000</span> <span class="per">/ month</span></div>
+        <p class="usd">30 days, renew any time</p>
+        <ul class="ticks"><li>5 HD downloads a month, no watermark</li><li>Every template, size, style and chart</li><li>Printable worksheets</li><li>Magic create: 2 a day</li></ul>
+        <a class="btn btn-ghost" href="app/">Start in the app</a>
+      </div>
+      <div class="price best">
+        <span class="badge">BEST VALUE</span>
+        <h3>Unlimited</h3>
+        <p class="who">For businesses, creators and teachers</p>
+        <div><span class="amount">₦5,000</span> <span class="per">/ month</span></div>
+        <p class="usd">30 days, renew any time</p>
+        <ul class="ticks"><li>Unlimited HD downloads, no watermark</li><li>Everything in Lite</li><li>AI voice-over and translation</li><li>Card auto-renew if you want it</li></ul>
+        <a class="btn btn-primary" href="app/">Start in the app</a>
+      </div>
+    </div>
+    <h3 class="pgroup">💻 Desktop app <small>pay once, Windows &amp; Mac, works offline</small></h3>
     <div class="prices">
       <div class="price">
         <h3>Basic</h3>
         <p class="who">Everything you need to start</p>
         <div><span class="amount" data-price="basic">₦20,000</span></div>
         <p class="usd">One-time payment</p>
-        <ul class="ticks">
-          <li>Beliyona Studio app with every feature</li>
-          <li>Starter Pack (6 templates)</li>
-          <li>Character creator</li>
-          <li>Content ideas generator</li>
-          <li>Step-by-step Start Here guide</li>
-        </ul>
+        <ul class="ticks"><li>The desktop app with every feature</li><li>Starter Pack (6 templates)</li><li>Character creator</li><li>Step-by-step Start Here guide</li></ul>
         <a class="btn btn-ghost" href="#pricing" data-buy="basic">Get Basic</a>
       </div>
-      <div class="price best">
-        <span class="badge">MOST POPULAR</span>
+      <div class="price">
         <h3>Premium</h3>
-        <p class="who">For creators, businesses &amp; teachers</p>
+        <p class="who">More templates and characters</p>
         <div><span class="amount" data-price="premium">₦35,000</span></div>
         <p class="usd">One-time payment</p>
-        <ul class="ticks">
-          <li>Everything in Basic</li>
-          <li>All 6 template packs (37 templates)</li>
-          <li>10 bonus characters</li>
-          <li>Kids, quiz and infographic packs</li>
-          <li>Free updates to included packs</li>
-        </ul>
-        <a class="btn btn-primary" href="#pricing" data-buy="premium">Get Premium</a>
+        <ul class="ticks"><li>Everything in Basic</li><li>All 6 template packs (37 templates)</li><li>10 bonus characters</li><li>Free updates to included packs</li></ul>
+        <a class="btn btn-ghost" href="#pricing" data-buy="premium">Get Premium</a>
       </div>
     </div>
-    <div class="team" id="free"><div><strong>Not sure yet? Try it free.</strong><span>The free edition has the full studio. Videos up to 30 seconds, with a small watermark. Windows &amp; Mac.</span></div><a class="btn btn-primary btn-sm" href="assets/beliyona-studio-free.zip" download="Beliyona Studio - Free.zip">Download free</a></div>
-    <div class="team"><div><strong>Buying for a team?</strong><span>5-person licence: Basic ₦50,000 · Premium ₦85,000. That's half price per person.</span></div><a class="btn btn-ghost btn-sm" href="mailto:hello@studio.beliyona.com?subject=Team%20licence">Get a team licence</a></div>
-    <p class="note">No monthly fees, ever. Already have Basic? <a href="mailto:hello@studio.beliyona.com">Contact us</a> to upgrade to Premium for ₦15,000.</p>
+    <div class="team"><div><strong>Buying for a team or school?</strong><span>Desktop 5-person licence: Basic ₦50,000 · Premium ₦85,000. Ask us about school plans for the phone app.</span></div><a class="btn btn-ghost btn-sm" href="mailto:hello@studio.beliyona.com?subject=Team%20or%20school%20plan">Contact us</a></div>
+    <p class="note">All payments are final and non-refundable. Try everything free before you pay. <a href="terms.html#plans">Plan terms</a></p>
   </div>
 </section>
 
@@ -425,15 +415,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
   <div class="wrap">
     <div class="center"><div class="eyebrow">Questions</div><h2>Frequently asked questions</h2></div>
     <div class="faq">
-      <details><summary>Do I need to pay monthly?</summary><p>No. You pay once and the app is yours to keep.</p></details>
-      <details><summary>Does it work on my phone?</summary><p>You make videos on a laptop or desktop with Chrome or Microsoft Edge (Windows or Mac). The videos you make can be posted from your phone.</p></details>
-      <details><summary>Do I need the internet?</summary><p>Only to download it. After that, Beliyona Studio works offline, and nothing you make is uploaded anywhere.</p></details>
-      <details><summary>Do I need editing or design skills?</summary><p>No. Choose a template, change the words, record your voice and press Export. The animation is done for you.</p></details>
-      <details><summary>Can I use the videos for my business or clients?</summary><p>Yes. You can use the videos and images you make for personal and commercial purposes, including client work.</p></details>
-      <details><summary>Can the character sound like me?</summary><p>Yes. Record your own voice and the character's mouth moves with it. You can also use free computer voices that run on your computer.</p></details>
-      <details><summary>How do I get it after paying?</summary><p>You get a download link straight away. Unzip the folder, open Beliyona Studio and follow the Start Here guide.</p></details>
-      <details><summary>Can I get a refund?</summary><p>Beliyona Studio is a digital download, so all sales are final unless the files are faulty. If something doesn't work, contact us and we'll fix it or refund you.</p></details>
-      <details><summary>Can I share it with my team?</summary><p>Each purchase is for one person, and each copy shows the buyer's name. For teams, get a 5-person team licence: Basic for ₦50,000 or Premium for ₦85,000 (half price per person). Email <a href="mailto:hello@studio.beliyona.com?subject=Team%20licence">hello@studio.beliyona.com</a> to order.</p></details>
+      <details><summary>Can I try it for free?</summary><p>Yes. Open the phone app and make as many videos as you like. Free videos show a watermark and can't be downloaded. Choose a plan when you're ready to download.</p></details>
+      <details><summary>Do I need to install anything?</summary><p>No. The phone app runs in Chrome or Safari. Tip: use "Add to Home screen" so it opens like an app. The desktop app is a download for Windows and Mac.</p></details>
+      <details><summary>Which plan should I pick?</summary><p>Lite (₦2,000 a month) gives you 5 downloads. Unlimited (₦5,000 a month) has no download limit and suits businesses and teachers who post often. The desktop app is a one-off payment if you prefer a computer.</p></details>
+      <details><summary>Will I be charged every month?</summary><p>Only if you switch on card auto-renew. Otherwise a plan lasts 30 days and stops. You can turn auto-renew off any time in the app.</p></details>
+      <details><summary>Do I need editing or design skills?</summary><p>No. Pick a template or describe your video, tap anything to change it, and download. The animation is done for you.</p></details>
+      <details><summary>Can the presenter speak?</summary><p>Yes. Record your own voice and the character's mouth moves with it, or tap AI voice to have it read your words.</p></details>
+      <details><summary>Can I add my logo and product photos?</summary><p>Yes. Add your logo, page name and link once and they appear on every video. Product photos stay on your phone and are never uploaded.</p></details>
+      <details><summary>Can I use the videos for my business or clients?</summary><p>Yes. Videos you download on a paid plan are yours to use for personal and business content, including adverts and client work.</p></details>
+      <details><summary>Can I get a refund?</summary><p>No. All payments are final and non-refundable, so please try everything free first. If something doesn't work, email us and we'll help.</p></details>
+      <details><summary>Is it good for teachers?</summary><p>Yes. Make stories with two characters, phonics, flashcards, quizzes and labelled diagrams, then print a matching worksheet with an answer key.</p></details>
     </div>
   </div>
 </section>
@@ -441,8 +432,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 <section class="final">
   <div class="wrap">
     <h2>Your next viral reel is <em style="font-family:Georgia,serif;font-weight:400;color:var(--accent)">5 minutes</em> away</h2>
-    <p class="sub" style="margin-inline:auto">Join creators, small businesses and teachers making animated content without the monthly bills.</p>
-    <a class="btn btn-primary" href="#pricing">Get Beliyona Studio now</a>
+    <p class="sub" style="margin-inline:auto">Join creators, small businesses and teachers making animated videos and infographics on their phones.</p>
+    <a class="btn btn-primary" href="app/">Open the app, free to try</a>
   </div>
 </section>
 
@@ -483,8 +474,7 @@ const SHOP = {
       el.insertAdjacentHTML('afterend', '<span class="was">'+el.textContent+'</span>');
       el.textContent = now;
     });
-    document.querySelectorAll('.usd').forEach(el=>el.textContent = 'One-time payment, launch week only');
-    document.querySelectorAll('.note').forEach(el=>el.textContent = 'No monthly fees, ever. Launch prices end when launch week ends.');
+    document.querySelectorAll('[data-price]').forEach(el=>{ const u = el.closest('.price') && el.closest('.price').querySelector('.usd'); if(u) u.textContent = 'One-time payment, launch week only'; });
   }
 })();
 </script>

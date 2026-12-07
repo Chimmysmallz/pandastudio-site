@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://js.paystack.co https://*.paystack.co https://*.paystack.com https://apis.google.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'self' data: blob:; font-src 'self'; connect-src 'self' data: blob: https://hype-pay.chidexnwabulue.workers.dev https://*.googleapis.com https://*.paystack.co https://*.paystack.com; frame-src https://*.paystack.co https://*.paystack.com https://hypeactive-ba75d.firebaseapp.com https://accounts.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://*.paystack.com">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="stylesheet" href="studio.css?v=202612071033">
+<link rel="stylesheet" href="studio.css?v=202612071058">
 </head>
 <body>
 <header class="top">
@@ -23,46 +23,62 @@
   <div class="brand"><span class="logo">🐼</span><span class="word">Beliyona</span> <b>Studio</b></div>
   <span class="sp"></span>
   <button id="planChip" class="chip free">Free preview</button>
+  <button id="helpBtn" class="btn sm icon" aria-label="Help">?</button>
   <button id="acctBtn" class="btn sm">Sign in</button>
 </header>
 <main>
   <section id="home" class="screen on">
     <div class="hero">
       <h1>Make a scroll-stopping video in <em>2 minutes</em></h1>
-      <p>Lessons, stories, quizzes, infographics and adverts. Pick a template or describe it, change the words, add an AI voice, and download.</p>
-      <button id="magicBtn" class="btn primary block" style="margin-top:14px;font-size:17px;padding:15px">✨ Magic create: describe your video</button>
+      <p>Lessons, stories, quizzes, infographics and adverts, on your phone. No editing skills needed.</p>
     </div>
-    <h2 class="sec">Start with a template</h2>
-    <div class="pills" id="tplCats" style="margin-bottom:12px"></div>
+    <div class="starts">
+      <button id="magicBtn" class="start magic"><span class="ico">✨</span><b>Describe it</b><small>Type what you want. We build the whole video.</small></button>
+      <button id="tplJump" class="start"><span class="ico">📋</span><b>Pick a template</b><small>27 ready-made videos to edit.</small></button>
+      <button id="newBlank" class="start"><span class="ico">＋</span><b>Start blank</b><small>Build it scene by scene.</small></button>
+    </div>
+    <div id="draftsWrap" hidden><h2 class="sec">Your videos <small>saved on this phone</small></h2><div id="drafts" class="drafts"></div></div>
+    <h2 class="sec" id="tplHead">Templates</h2>
+    <div class="tplbar"><input id="tplSearch" type="search" placeholder="Search: menu, story, budget, quiz…" aria-label="Search templates"></div>
+    <div class="pills cats" id="tplCats"></div>
     <div id="tplGrid" class="tgrid"></div>
-    <button id="newBlank" class="btn block" style="margin-top:12px">＋ Start from scratch</button>
-    <h2 class="sec">Your videos</h2>
-    <div id="drafts" class="drafts"></div>
-    <p class="legal">Free to use, with a watermark. Remove it from ₦2,000 a month. <a href="../">About Beliyona Studio</a> · <a href="../terms.html#privacy">Privacy</a> · <a href="../terms.html#plans">Terms</a></p>
+    <div class="empty" id="tplNone" hidden>No templates match. Try another word, or tap ✨ Describe it.</div>
+    <ol class="how"><li><b>Pick</b> a template or describe your video</li><li><b>Tap anything</b> to change words, colours and photos</li><li><b>Download</b> in HD for Reels, TikTok, Status or YouTube</li></ol>
+    <p class="legal">Free to try. Downloads from ₦2,000 a month. <a href="../">About Beliyona Studio</a> · <a href="../terms.html#privacy">Privacy</a> · <a href="../terms.html#plans">Terms</a></p>
   </section>
   <section id="editor" class="screen">
-    <div class="stagewrap" id="stagewrap">
-      <div class="stage" id="stage"><canvas id="cv"></canvas><button id="bigPlay" class="bigplay" aria-label="Play">▶</button><span class="taphint" id="tapHint">Tap anything to edit · swipe for next scene</span></div>
+    <div class="ed">
+      <div class="ed-left">
+        <div class="edbar"><input id="pname" class="pname" maxlength="60" aria-label="Video name"><span id="savedTag" class="saved">Saved ✓</span></div>
+        <div class="stagewrap" id="stagewrap">
+          <div class="stage" id="stage"><canvas id="cv"></canvas><button id="bigPlay" class="bigplay" aria-label="Play">▶</button><span class="taphint" id="tapHint">Tap anything to edit · swipe for the next scene</span></div>
+        </div>
+        <div class="transport"><button id="playBtn" class="btn sm">▶ Play all</button><button id="undoBtn" class="btn sm icon" aria-label="Undo">↶</button><button id="redoBtn" class="btn sm icon" aria-label="Redo">↷</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Video position"><span class="tc" id="tc">0.0s</span></div>
+        <div class="striphead"><b>Scenes</b><span>Tap a scene to edit it · ＋ to add</span></div>
+        <div id="strip" class="strip"></div>
+      </div>
+      <div class="ed-right">
+        <nav class="tabs" aria-label="Edit options">
+          <button class="tab on" data-tab="edit">✏️ Words</button>
+          <button class="tab" data-tab="style">🎨 Look</button>
+          <button class="tab" data-tab="char">🧑🏾 Presenter</button>
+          <button class="tab" data-tab="sound">🎵 Voice & music</button>
+          <button class="tab" data-tab="brand">🏷️ Brand</button>
+          <button class="tab" data-tab="size">📐 Size</button>
+        </nav>
+        <div id="panel" class="panel"></div>
+        <div class="nextstep" id="nextStep"></div>
+      </div>
     </div>
-    <div class="transport"><button id="playBtn" class="btn sm">▶ Play all</button><button id="undoBtn" class="btn sm" aria-label="Undo">↶</button><button id="redoBtn" class="btn sm" aria-label="Redo">↷</button><input id="scrub" type="range" min="0" max="1000" value="0" aria-label="Video position"><span class="tc" id="tc">0.0s</span></div>
-    <div id="strip" class="strip"></div>
-    <nav class="tabs">
-      <button class="tab on" data-tab="edit">✏️ Edit</button>
-      <button class="tab" data-tab="style">🎨 Style</button>
-      <button class="tab" data-tab="char">🧑 Character</button>
-      <button class="tab" data-tab="sound">🎵 Sound</button>
-      <button class="tab" data-tab="size">📐 Size</button>
-      <button class="tab" data-tab="brand">🏷️ Brand</button>
-    </nav>
-    <div id="panel" class="panel"></div>
   </section>
 </main>
-<div class="dlbar" id="dlbar"><button class="btn primary" id="dlBtn">⬇ Download video</button></div>
+<div class="dlbar" id="dlbar"><button class="btn primary" id="dlBtn">⬇ Download</button></div>
+<div class="coach" id="coach" hidden></div>
 <div id="sheet" class="sheet"><div class="sheet-card"><button class="sheet-x" aria-label="Close">×</button><div id="sheetBody"></div></div></div>
 <div id="toast" role="status"></div>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://js.paystack.co/v1/inline.js" async></script>
-<script src="studio.js?v=202612071033"></script>
+<script src="studio.js?v=202612071058"></script>
 </body>
 </html>
